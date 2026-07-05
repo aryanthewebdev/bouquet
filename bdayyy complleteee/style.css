@@ -1,0 +1,71 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body, html {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    font-family: Arial, sans-serif;
+    /* Soft pink gradient fallback if the video takes a second to load */
+    background: linear-gradient(180deg, #ffe5ec 0%, #ffb3c1 100%); 
+}
+
+#bg-video {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    z-index: -1;
+    transform: translate(-50%, -50%);
+    object-fit: cover;
+    opacity: 0.7;
+}
+
+#canvas-container {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+    /* Ensures nothing blocks the background */
+    background: transparent !important; 
+}
+
+.overlay {
+    position: absolute;
+    top: 5%;
+    left: 50%;
+    transform: translateX(-50%);
+    z-index: 2;
+    text-align: center;
+    color: #4a1525;
+    pointer-events: none;
+}
+body, html {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    position: fixed; /* Prevents mobile browser pull-to-refresh gestures */
+    font-family: Arial, sans-serif;
+    background: linear-gradient(180deg, #ffe5ec 0%, #ffb3c1 100%); 
+    
+    /* Disable accidental text selection/highlighting during 3D drags */
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-touch-callout: none;
+}
+
+/* Adjust overlay typography size for small screens */
+.overlay h1 {
+    font-size: 1.8rem; /* Scaled down from 2.5rem */
+}
+.overlay p {
+    font-size: 0.9rem;
+}

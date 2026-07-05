@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>3D Dynamic Flower Bouquet</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Background Video for Falling Sakura Petals -->
+    <video autoplay muted loop id="bg-video">
+        <source src="https://assets.mixkit.co/videos/preview/mixkit-falling-pink-sakura-petals-43254-large.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+    </video>
+
+    <!-- Overlay content to ground the scene -->
+    <div class="overlay">
+        <h1>For You</h1>
+        <p>A dynamic 3D bouquet of everlasting blooms</p>
+    </div>
+
+    <!-- Container for the 3D Bouquet -->
+    <div id="canvas-container"></div>
+
+    <!-- Include Three.js and OrbitControls for interaction -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
